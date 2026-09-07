@@ -23,12 +23,17 @@ if (isset($_POST['login'])) {
             $_SESSION['user_id'] = $user['user_id'];
             $_SESSION['role']    = $user['role'];
 
-            if ($user['role'] === 'admin') {
-                header("Location: ../admin/manage_users.php");
-            } else {
-                header("Location: ../user/view_services.php");
-            }
-            exit;
+           if ($user['role'] === 'admin') {
+
+    header("Location: ../admin/manage_users.php");
+    exit;
+
+} else {
+
+    header("Location: farmer_dashboard.php");
+    exit;
+
+}
         } else {
             $error = "Wrong password";
         }

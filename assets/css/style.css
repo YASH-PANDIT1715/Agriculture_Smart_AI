@@ -1,20 +1,11 @@
-@media (max-width:768px){
-
-.hero-text{
-font-size:18px;
-}
-
-button{
-padding:12px 20px;
-font-size:16px;
-}
-
-}
-
-
+/* =========================================================
+   OM AGRICULTURE SERVICE CENTER
+   CLEAN UPDATED MASTER CSS
+   ========================================================= */
 
 
 /* ================= RESET ================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -22,238 +13,405 @@ font-size:16px;
     font-family: Arial, sans-serif;
 }
 
-html, body {
-    height: 100%;
+html {
+    min-height: 100%;
 }
 
-/* ================= BACKGROUND IMAGE ================= */
 body {
-    position: relative;
     min-height: 100vh;
+    position: relative;
 }
+
+
+/* ================= BACKGROUND IMAGE ================= */
 
 .bg-img {
     position: fixed;
     inset: 0;
+
     width: 100%;
     height: 100%;
+
     object-fit: cover;
+
     z-index: -1;
 }
 
-/* ================= HEADER ================= */
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
 .header {
-    height: 100px;
-    padding: 0 80px;
-    background: rgba(46, 122, 50, 0.95);
+    min-height: 100px;
+
+    padding: 16px 50px;
+
+    background: rgba(46, 122, 50, 0.90);
+
     display: flex;
+
     align-items: center;
+
     justify-content: space-between;
+
+    gap: 25px;
 }
 
 .site-title {
-    font-size: 65px;
+    font-size: 42px;
+
     font-weight: 700;
+
     color: #000;
+
+    line-height: 1.1;
+}
+
+.header nav {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
 }
 
 .header nav a {
     color: #fff;
-    font-size: 30px;
-    margin-left: 30px;
-    text-decoration: underline;
-    text-underline-offset: 8px;
+
+    font-size: 24px;
+
     font-weight: bold;
+
+    text-decoration: none;
+
+    padding: 5px 0;
+
+    border-bottom: 3px solid transparent;
+
+    transition: 0.3s ease;
 }
 
-/* ================= FRONT CONTENT ================= */
+.header nav a:hover,
+.header nav a.active {
+    border-bottom-color: #fff;
+}
+
+
+/* =========================================================
+   HOME / FRONT CONTENT
+   ========================================================= */
+
 .front-content {
     min-height: calc(100vh - 100px);
+
     display: flex;
+
     justify-content: center;
-    align-items: center;
-    padding: 40px 0;
+
+    align-items: flex-start;
+
+    padding: 45px 20px 60px;
 }
 
 .content-wrapper {
+    width: min(1100px, 92%);
+
     display: flex;
+
     flex-direction: column;
+
     align-items: center;
-    gap: 40px;
-    width: 70%;
+
+    gap: 28px;
+
     text-align: center;
 }
 
-/* ================= HERO TEXT ================= */
-.hero-text .faint-bg {
-    padding: 20px 80px;
-    background: rgba(255,255,255,0.7);
-    border-radius: 14px;
-    font-size: 38px;
-    font-weight: 700;
-    color: #1e40af;
+
+/* =========================================================
+   HERO DESCRIPTION
+   ========================================================= */
+
+.hero-text {
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
 }
 
-/* ================= BUTTONS ================= */
+.hero-text .faint-bg {
+    width: min(850px, 95%);
+
+    padding: 20px 35px;
+
+    /* More transparent so background is visible */
+    background: rgba(255, 255, 255, 0.42);
+
+    border-radius: 16px;
+
+    font-size: 25px;
+
+    font-weight: 700;
+
+    color: #174ea6;
+
+    line-height: 1.4;
+
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.10);
+
+    backdrop-filter: blur(2px);
+}
+
+
+/* =========================================================
+   HOME BUTTONS
+   ========================================================= */
+
 .btn-group-faint {
     display: flex;
-    gap: 25px;
-    padding: 25px 50px;
-    background: rgba(255,255,255,0.7);
-    border-radius: 16px;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 18px 28px;
+
+    background: rgba(255, 255, 255, 0.42);
+
+    border-radius: 14px;
+
+    backdrop-filter: blur(2px);
 }
 
 .btn {
-    padding: 16px 40px;
-    font-size: 30px;
-    border-radius: 30px;
-    font-weight: 600;
+    display: inline-block;
+
+    padding: 13px 27px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #2e7d32;
+
+    color: #fff;
+
+    cursor: pointer;
+
     text-decoration: none;
-    transition: transform 0.3s ease;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: #256628;
+
+    transform: translateY(-2px);
 }
 
 .register-btn {
     background: #2f3e46;
+
     color: #fff;
+}
+
+.register-btn:hover {
+    background: #263238;
 }
 
 .login-btn {
     background: #2e7d32;
+
     color: #fff;
 }
 
-.btn:hover {
-    transform: scale(1.05);
+.login-btn:hover {
+    background: #256628;
 }
 
-/* ================= YEAR ================= */
+
+/* =========================================================
+   HOME PAGE YEAR
+   ========================================================= */
+
 .year-text {
-    position: fixed;
-    bottom: 25px;
-    left: 50%;
-    transform: translateX(-50%);
+    width: 100%;
+
+    text-align: center;
+
+    padding: 20px;
 }
 
 .year-faint {
-    padding: 12px 22px;
-    background: rgba(255,255,255,0.7);
+    display: inline-block;
+
+    padding: 9px 20px;
+
+    background: rgba(255, 255, 255, 0.60);
+
     border-radius: 10px;
-    font-size: 36px;
+
+    font-size: 25px;
+
     font-weight: 700;
+
     color: red;
 }
 
 
+/* =========================================================
+   ABOUT PAGE
+   ========================================================= */
 
-
-
-
-/*about*/
-/* ABOUT PAGE */
 .page-box {
-    max-width: 1500px;
-    margin: auto;
-    background: #ffffff;
+    width: min(1500px, 94%);
+
+    margin: 40px auto;
+
+    background: #fff;
+
     padding: 35px;
+
     border-radius: 10px;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
 }
 
 .about-text {
-    font-size: 35px;
-    line-height: 1.8;
+    font-size: 28px;
+
+    line-height: 1.7;
+
     margin-bottom: 18px;
+
     color: blue;
+
     text-align: center;
 }
 
 .section-heading {
     margin: 25px 0 35px;
-    color: black;
+
+    color: #000;
+
     text-align: center;
-    font-size: 40px;
+
+    font-size: 36px;
 }
 
 .feature-list {
     list-style: none;
+
     padding: 0;
+
     text-align: center;
 }
 
 .feature-list li {
-    padding: 8px 0;
-   color:black;
-    font-size: 30px;
+    padding: 10px 0;
+
+    color: #000;
+
+    font-size: 24px;
+
     border-bottom: 1px dashed #c8e6c9;
 }
 
 
+/* =========================================================
+   CONTACT INFO
+   ========================================================= */
 
-/*contact  info*/
 .contact-box {
     background: #f1f8e9;
+
     border-left: 5px solid #2e7d32;
+
     padding: 15px 20px;
+
     border-radius: 8px;
 
     max-width: 400px;
+
     margin: 20px auto;
 
     text-align: center;
 
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 
-    display: block;   /* 👉 important */
+    display: block;
 }
+
 .contact-box strong {
     color: #2e7d32;
+
     font-size: 16px;
 }
 
 .contact-box p {
     margin: 5px 0;
+
     font-size: 15px;
+
     color: #333;
 }
 
 
-/* ACTIVE NAV */
-nav a.active {
-    font-weight: bold;
-    border-bottom: 2px solid #ffffff;
-    left:50%;
-    text-align:center;
-}
+/* =========================================================
+   SERVICES
+   ========================================================= */
 
-/* SERVICES TABLE */
 table {
     width: 100%;
+
     border-collapse: collapse;
 }
 
 .services-title {
     text-align: center;
+
     font-size: 40px;
+
     font-weight: 700;
+
     color: #2e7d32;
 }
 
 .table-box {
     width: 95%;
+
     margin: 0 auto;
+
     background-color: #fff;
 }
 
 .table-box th {
     background-color: #2e7d32;
+
     color: white;
+
     padding: 12px;
+
     text-align: center;
 }
 
 .table-box td {
     padding: 12px;
+
     border-bottom: 1px solid #ddd;
+
     text-align: center;
 }
 
@@ -263,150 +421,171 @@ table {
 
 .table-title {
     margin-top: 40px;
+
     margin-bottom: 30px;
+
     text-align: center;
-   color:black;
-  font:40px;
+
+    color: #000;
+
+    font-size: 40px;
 }
 
 .footer {
-  margin-top:5%;
-  text-align:center;
-  font-size:40px
+    margin-top: 5%;
+
+    text-align: center;
+
+    font-size: 32px;
 }
-
-
-
 
 .title-bar {
-  color:black;
-  margin-left:46%;
-  font-size:50px;
+    color: #000;
+
+    margin-left: 0;
+
+    text-align: center;
+
+    font-size: 42px;
 }
 
 
+/* =========================================================
+   LOGIN & REGISTER
+   ========================================================= */
 
-
-/* =========================
-   LOGIN & REGISTER PAGES
-   ========================= */
-
-
-
-
-
-/* Page wrapper (header खाली center) */
 .form-section {
     min-height: calc(100vh - 100px);
+
     display: flex;
+
     align-items: center;
+
     justify-content: center;
 
-    /* zoom stable */
     padding: 40px 15px;
 
     background: linear-gradient(
-        rgba(255,255,255,0.85),
-        rgba(255,255,255,0.85)
+        rgba(255, 255, 255, 0.85),
+        rgba(255, 255, 255, 0.85)
     );
 }
 
-/* =========================
-   FORM BOX (MAIN CARD)
-   ========================= */
 .form-box {
-    width: min(440px, 92vw);   /* 🔥 zoom fix */
-    background: rgba(255,255,255,0.88);
+    width: min(440px, 92vw);
+
+    background: rgba(255, 255, 255, 0.92);
+
     padding: 38px 42px;
+
     border-radius: 18px;
-    box-shadow: 0 14px 38px rgba(0,0,0,0.18);
+
+    box-shadow: 0 14px 38px rgba(0, 0, 0, 0.18);
+
     text-align: center;
 
-    /* ⭐ MOST IMPORTANT (zoom issue fix) */
     transform: translateZ(0);
 }
 
-/* =========================
-   HEADING
-   ========================= */
 .form-box h2 {
     margin-bottom: 8px;
+
     font-size: 30px;
+
     color: #2e7d32;
+
     font-weight: 700;
 }
 
-/* Subtitle */
 .form-subtext {
     font-size: 15px;
+
     color: #555;
+
     margin-bottom: 24px;
 }
 
-/* =========================
-   INPUT GROUP
-   ========================= */
 .form-group {
     text-align: left;
+
     margin-bottom: 18px;
 }
 
 .form-group label {
     display: block;
+
     font-size: 14px;
+
     font-weight: 600;
+
     margin-bottom: 6px;
+
     color: #333;
 }
 
 .form-group input {
     width: 100%;
+
     padding: 14px 16px;
+
     border-radius: 12px;
+
     border: 1px solid #ccc;
+
     font-size: 16px;
+
     transition: 0.3s;
 }
 
 .form-group input:focus {
     outline: none;
+
     border-color: #2e7d32;
-    box-shadow: 0 0 0 2px rgba(46,125,50,0.18);
+
+    box-shadow: 0 0 0 2px rgba(46, 125, 50, 0.18);
 }
 
-/* =========================
-   SUBMIT BUTTON
-   ========================= */
 .full-btn {
     width: 100%;
+
     padding: 15px;
+
     border-radius: 32px;
+
     border: none;
+
     background: #2e7d32;
+
     color: #fff;
+
     font-size: 18px;
+
     font-weight: 700;
+
     cursor: pointer;
+
     transition: all 0.3s ease;
 }
 
 .full-btn:hover {
     background: #256628;
+
     transform: translateY(-2px);
 }
 
-/* =========================
-   FOOTER TEXT
-   ========================= */
 .form-footer-text {
     margin-top: 20px;
+
     font-size: 14px;
+
     color: #555;
 }
 
 .form-footer-text a {
     color: #2e7d32;
+
     font-weight: 600;
+
     text-decoration: none;
 }
 
@@ -414,10 +593,328 @@ table {
     text-decoration: underline;
 }
 
-/* =========================
+
+/* =========================================================
+   MY BOOKINGS
+   ========================================================= */
+
+.btn-my-bookings {
+    display: inline-block;
+
+    background: linear-gradient(
+        135deg,
+        #16a34a,
+        #15803d
+    );
+
+    color: #fff;
+
+    padding: 12px 22px;
+
+    text-decoration: none;
+
+    border-radius: 30px;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+
+    transition: all 0.3s ease;
+}
+
+.btn-my-bookings:hover {
+    background: linear-gradient(
+        135deg,
+        #15803d,
+        #166534
+    );
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================================
+   BACK BUTTON
+   ========================================================= */
+
+.btn-back {
+    display: inline-block;
+
+    background: gray;
+
+    text-decoration: none;
+
+    color: #fff;
+
+    padding: 12px 22px;
+
+    border-radius: 6px;
+
+    margin-top: 10px;
+}
+
+.btn-back:hover {
+    background: #555;
+}
+
+
+/* =========================================================
+   BOOKING PAGE
+   ========================================================= */
+
+.booking-page {
+    min-height: 100vh;
+
+    background: linear-gradient(
+        135deg,
+        #a8edea,
+        #fed6e3
+    );
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 30px 15px;
+}
+
+.booking-box {
+    background: white;
+
+    width: min(420px, 94vw);
+
+    padding: 35px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.booking-box h2 {
+    color: #2e8b57;
+
+    margin-bottom: 10px;
+}
+
+.line {
+    height: 3px;
+
+    width: 70px;
+
+    background: #2e8b57;
+
+    margin: 10px auto 25px;
+
+    border-radius: 5px;
+}
+
+.info {
+    text-align: left;
+
+    margin-bottom: 20px;
+}
+
+.info p {
+    font-size: 16px;
+
+    margin: 12px 0;
+
+    color: #333;
+}
+
+.info span {
+    font-weight: bold;
+}
+
+.price {
+    font-size: 28px;
+
+    color: #27ae60;
+
+    font-weight: bold;
+
+    margin: 15px 0;
+}
+
+.confirm-btn {
+    width: 100%;
+
+    padding: 14px;
+
+    font-size: 18px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: linear-gradient(
+        135deg,
+        #2ecc71,
+        #27ae60
+    );
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.confirm-btn:hover {
+    transform: scale(1.03);
+
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+/* =========================================================
+   TOP BAR
+   ========================================================= */
+
+.top-bar {
+    position: absolute;
+
+    top: 20px;
+
+    right: 40px;
+}
+
+
+/* =========================================================
    MOBILE RESPONSIVE
-   ========================= */
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    .header {
+        padding: 18px 20px;
+
+        flex-direction: column;
+
+        text-align: center;
+
+        gap: 15px;
+    }
+
+    .site-title {
+        font-size: 34px;
+    }
+
+    .header nav {
+        gap: 15px;
+    }
+
+    .header nav a {
+        font-size: 20px;
+    }
+
+    .front-content {
+        padding: 30px 15px 45px;
+    }
+
+    .content-wrapper {
+        width: 95%;
+    }
+
+    .hero-text .faint-bg {
+        width: 100%;
+
+        padding: 18px 18px;
+
+        font-size: 20px;
+
+        line-height: 1.35;
+
+        background: rgba(255, 255, 255, 0.40);
+    }
+
+    .btn-group-faint {
+        flex-direction: column;
+
+        width: 100%;
+
+        padding: 18px;
+    }
+
+    .btn {
+        width: 100%;
+
+        text-align: center;
+    }
+
+    .year-text {
+        position: static;
+
+        margin-top: 10px;
+    }
+
+    .year-faint {
+        font-size: 20px;
+    }
+
+    .page-box {
+        width: 94%;
+
+        padding: 25px 18px;
+    }
+
+    .about-text {
+        font-size: 20px;
+    }
+
+    .section-heading {
+        font-size: 28px;
+    }
+
+    .feature-list li {
+        font-size: 18px;
+    }
+
+    .table-box {
+        width: 100%;
+
+        overflow-x: auto;
+    }
+
+    .services-title,
+    .table-title {
+        font-size: 30px;
+    }
+
+    .footer {
+        font-size: 24px;
+    }
+
+    .top-bar {
+        position: static;
+
+        text-align: center;
+
+        margin: 15px;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
 @media (max-width: 480px) {
+
+    .site-title {
+        font-size: 28px;
+    }
+
+    .header nav a {
+        font-size: 18px;
+    }
+
     .form-box {
         padding: 30px 26px;
     }
@@ -425,157 +922,14 @@ table {
     .form-box h2 {
         font-size: 26px;
     }
-}
 
+    .booking-box {
+        padding: 25px 20px;
+    }
 
+    .hero-text .faint-bg {
+        font-size: 18px;
 
-.btn-my-bookings{
-    background: linear-gradient(135deg, #16a34a, #15803d);
-    color: #fff;
-
-    /* 🔼 size वाढवण्यासाठी */
-    padding: 20px 30px;      /* आधी 10px 18px होतं */
-    font-size: 18px;         /* आधी 14px होतं */
-    font-weight: 600;
-
-    border-radius: 30px;     /* थोडा premium look */
-    text-decoration: none;
-
-    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
-    transition: all 0.3s ease;
-}
-
-.btn-my-bookings:hover{
-    background: linear-gradient(135deg, #15803d, #166534);
-    transform: translateY(-3px); /* hover ला उठल्यासारखं */
-}
-
-
-
-.btn {
-    display:inline-block;
-    padding:12px 22px;
-    border:none;
-    background:#2e7d32;
-    color:#fff;
-    cursor:pointer;
-    border-radius:6px;
-    text-decoration:none;
-    font-size:16px;
-    margin-right:10px;
-}
-
-.btn:hover{
-    background:#256628;
-}
-
-.btn-back {
-    display:inline-block;
-    background:gray;
-    text-decoration:none;
-    color:#fff;
-    padding:12px 22px;
-    border-radius:6px;
-    margin-top:10px;
-}
-
-
-
-
-
-<style>
-body{
-    margin:0;
-    font-family: "Segoe UI", sans-serif;
-    background: linear-gradient(135deg,#a8edea,#fed6e3);
-    min-height:100vh;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-}
-
-.booking-box{
-    background:white;
-    width:420px;
-    padding:35px;
-    border-radius:15px;
-    text-align:center;
-    box-shadow:0 15px 40px rgba(0,0,0,0.2);
-}
-
-.booking-box h2{
-    color:#2e8b57;
-    margin-bottom:10px;
-}
-
-.line{
-    height:3px;
-    width:70px;
-    background:#2e8b57;
-    margin:10px auto 25px;
-    border-radius:5px;
-}
-
-.info{
-    text-align:left;
-    margin-bottom:20px;
-}
-
-.info p{
-    font-size:16px;
-    margin:12px 0;
-    color:#333;
-}
-
-.info span{
-    font-weight:bold;
-}
-
-.price{
-    font-size:28px;
-    color:#27ae60;
-    font-weight:bold;
-    margin:15px 0;
-}
-
-.confirm-btn{
-    width:100%;
-    padding:14px;
-    font-size:18px;
-    border:none;
-    border-radius:30px;
-    background:linear-gradient(135deg,#2ecc71,#27ae60);
-    color:white;
-    cursor:pointer;
-    transition:0.3s;
-}
-
-.confirm-btn:hover{
-    transform:scale(1.05);
-    box-shadow:0 10px 20px rgba(0,0,0,0.2);
-}
-</style>
-
-
-
-
-
-
-.top-bar{
-position:absolute;
-top:20px;
-right:40px;
-}
-
-.btn-my-bookings{
-background:#2e7d32;
-color:white;
-padding:10px 18px;
-text-decoration:none;
-border-radius:6px;
-font-weight:bold;
-}
-
-.btn-my-bookings:hover{
-background:#1b5e20;
+        padding: 16px 15px;
+    }
 }

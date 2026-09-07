@@ -1,0 +1,7 @@
+function writeLog($level, $message, $requestId = null) {
+    $date = date("Y-m-d H:i:s");
+    $requestId = $requestId ?? uniqid();
+    $log = "[$date] [$level] [requestId=$requestId] $message" . PHP_EOL;
+    file_put_contents(_DIR_ . "/logs/app.log", $log, FILE_APPEND);
+    return $requestId;
+}
