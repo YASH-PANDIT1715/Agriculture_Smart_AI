@@ -3,7 +3,7 @@ $host = "localhost";
 $port = "5432";
 $dbname = "agriculture_db";
 $user = "postgres";
-$password = "1234";
+$password = "yashp";
 
 $conn = pg_connect("host=$host port=$port dbname=$dbname user=$user password=$password");
 
