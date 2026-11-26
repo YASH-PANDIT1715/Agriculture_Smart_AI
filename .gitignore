@@ -4,3 +4,4 @@ __pycache__/
 *.save
 *.save.*
 logs/
+config/db_connect.php
